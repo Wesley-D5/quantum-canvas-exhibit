@@ -1,14 +1,14 @@
 # Quantum Canvas · Studio Lab AR Experience
 
-[Open Studio Lab](https://wesley-d5.github.io/quantum-canvas-exhibit/) · [Explore the layered photographs](https://wesley-d5.github.io/quantum-canvas-exhibit/?gallery=1&set=layered) · [Browse all 57 works](https://wesley-d5.github.io/quantum-canvas-exhibit/?gallery=1) · [Look inside the Red Sox set at 40°](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4751&set=layered&angle=40&lights=1)
+[Open Studio Lab](https://wesley-d5.github.io/quantum-canvas-exhibit/) · [Hallway](https://wesley-d5.github.io/quantum-canvas-exhibit/?gallery=1&set=hall) · [Paintings](https://wesley-d5.github.io/quantum-canvas-exhibit/?gallery=1&set=paintings) · [Browse all 69 works](https://wesley-d5.github.io/quantum-canvas-exhibit/?gallery=1) · [Look inside the Red Sox set at 40°](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4751&set=layered&angle=40&lights=1)
 
 ## At the exhibit
 
 Open the link in Safari or Chrome, tap **Open camera**, and allow camera access. Start with a print in view. Walk closer or turn toward another piece. Several works can play together. If you lose a work, bring back a distinctive detail or step back until you see the edges.
 
-Tap the red button to record up to a minute. Tap it again and choose **Save Video** or **Download** where available. Sound accompanies the four original paintings. Layered Studio Lab photos have two to six planes each, plus a distant curved backdrop. The gallery labels single-plane photos as stills. The gallery titles are descriptive.
+Tap the red button to record up to a minute. Tap it again and choose **Save Video** or **Download** where available. Sound accompanies the four original paintings. Layered Studio Lab photos have two to six planes each, plus a distant curved backdrop. All 69 works respond to viewpoint. Some titles are descriptive. The aerialist, motorcycle and six concert prints were sourced from phone views, so those previews have less fine detail.
 
-Each cutout uses the original photo. People hold their pose as the viewing angle changes. Google Nano Banana 3 on Higgsfield provided masks, wider scenery and overhead views. The renderer traces the view through the print into each scene. The floor, rear wall and ceiling meet along the photographed perspective lines. The sky or distant ceiling appears through the opening as you look up. Areas beyond the original camera view are reconstructions.
+Each cutout uses the original photo. People hold their pose as the viewing angle changes. Earlier masks, scenery and overhead views used Google Nano Banana 3 on Higgsfield. This edition also uses individually traced layers, height maps and generated background extensions from OpenAI. The renderer traces the view through the print into each scene. The floor, rear wall and ceiling meet along the photographed perspective lines. The sky or distant ceiling appears through the opening as you look up. Areas beyond the original camera view are reconstructions.
 
 Photos with light sources have animated lighting. The six artwork studies hold still until the viewer moves. Try the [sneaker outlines](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4748&set=layered&lights=1), [DreamWorks stage](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4750&set=layered&lights=1) and [mountain set](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4735&set=layered&angle=-35&tilt=15). Lighting follows the device’s reduced motion preference by default. Links with `lights=1` enable lighting, and `lights=0` holds it still.
 
@@ -16,7 +16,7 @@ For a borderless experience on iPhone, use Safari’s Share menu, select **Add t
 
 ## Explore from home
 
-In the gallery, choose **2.5D** and drag across a photograph to look behind the foreground. Tap to center the view. Use the arrows to change works. Drag within a painting to look around. Tap the longhorn to get its attention.
+In the gallery, choose **Paintings** or **Hallway**. Drag to look sideways, up or down. Pinch to move closer, pan with two fingers, and tap to reset. Use the arrows to change works. Tap the longhorn to get its attention. In camera mode, lock on to the print first and then approach slowly. Focus and the amount of visible detail determine how close the camera can get.
 
 [Four paintings together](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=1) · [Lion](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=lion) · [Blue portrait](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=blue) · [Copper portrait](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=copper) · [Longhorn](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=longhorn)
 
