@@ -6,7 +6,7 @@
 
 Open the link in Safari or Chrome, tap **Open camera**, and allow camera access. Start with a print in view. Walk closer or turn toward another piece. Several works can play together. If you lose a work, bring back a distinctive detail or step back until you see the edges.
 
-Tap the red button to record up to a minute. Tap it again and choose **Save Video** or **Download** where available. Sound accompanies the four original paintings. The 53 new works are silent, looping interpretations of the prints, created with local AI motion, depth estimation and image processing. The gallery titles are descriptive.
+Tap the red button to record up to a minute. Tap it again and choose **Save Video** or **Download** where available. Sound accompanies the four original paintings. The 53 Studio Lab works play silently in AR. A new set of Higgsfield films is rolling out, including [the singer](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4786) and [the green portrait](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4740), both generated with Muse Video 2.0. The gallery titles are descriptive.
 
 For a borderless experience on iPhone, use Safari’s Share menu, select **Add to Home Screen**, enable **Open as Web App** if shown, and launch from that icon. Normal browser tabs can retain their navigation bars.
 
