@@ -1,12 +1,14 @@
 # Quantum Canvas · Studio Lab AR Experience
 
-[Open Studio Lab](https://wesley-d5.github.io/quantum-canvas-exhibit/) · [Browse all 57 works](https://wesley-d5.github.io/quantum-canvas-exhibit/?gallery=1) · [Preview The Downpour](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4733)
+[Open Studio Lab](https://wesley-d5.github.io/quantum-canvas-exhibit/) · [View the 27 films](https://wesley-d5.github.io/quantum-canvas-exhibit/?gallery=1&set=motion) · [Browse all 57 works](https://wesley-d5.github.io/quantum-canvas-exhibit/?gallery=1) · [Preview The Downpour](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4733)
 
 ## At the exhibit
 
 Open the link in Safari or Chrome, tap **Open camera**, and allow camera access. Start with a print in view. Walk closer or turn toward another piece. Several works can play together. If you lose a work, bring back a distinctive detail or step back until you see the edges.
 
-Tap the red button to record up to a minute. Tap it again and choose **Save Video** or **Download** where available. Sound accompanies the four original paintings. The 53 Studio Lab works play silently in AR. A new set of Higgsfield films is rolling out, including [the singer](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4786) and [the green portrait](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4740), both generated with Muse Video 2.0. The gallery titles are descriptive.
+Tap the red button to record up to a minute. Tap it again and choose **Save Video** or **Download** where available. Sound accompanies the four original paintings. The first 27 Studio Lab photos have silent, six-second loops. The remaining 26 appear as still photographs. The gallery titles are descriptive.
+
+The films use the restored photographs as a fixed base. Only selected areas of scenery and light receive motion from Higgsfield Muse Video 2.0 and, in two scenes, Kling 4.0. In the WebGL player, a separate mask keeps the original people in place as the films loop. Five scenes also respond to viewing angle with layered background movement. Try [the lights](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4749&set=motion) or [the smoke above the crowd](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4752&set=motion).
 
 For a borderless experience on iPhone, use Safari’s Share menu, select **Add to Home Screen**, enable **Open as Web App** if shown, and launch from that icon. Normal browser tabs can retain their navigation bars.
 
