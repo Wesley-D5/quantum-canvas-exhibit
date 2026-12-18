@@ -14,7 +14,7 @@ For a borderless experience on iPhone, use Safari’s Share menu, select **Add t
 
 ## Explore from home
 
-In the gallery, choose **2.5D** and drag slowly across a photograph to look behind the foreground. Use the arrows or swipe quickly to change works. Drag within a painting to look around. Tap the longhorn to get its attention.
+In the gallery, choose **2.5D** and drag slowly across a photograph to look behind the foreground. Tap to center the view. Use the arrows or swipe quickly to change works. Drag within a painting to look around. Tap the longhorn to get its attention.
 
 [Four paintings together](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=1) · [Lion](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=lion) · [Blue portrait](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=blue) · [Copper portrait](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=copper) · [Longhorn](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=longhorn)
 
