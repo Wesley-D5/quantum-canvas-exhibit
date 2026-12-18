@@ -1,18 +1,28 @@
-# Quantum Canvas
+# Quantum Canvas · Studio Lab AR Experience
 
-[Open the exhibit](https://wesley-d5.github.io/quantum-canvas-exhibit/) · [Try the interactive gallery](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=1)
+[Open Studio Lab](https://wesley-d5.github.io/quantum-canvas-exhibit/) · [Browse all 57 works](https://wesley-d5.github.io/quantum-canvas-exhibit/?gallery=1) · [Preview The Downpour](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=4733)
 
-Open the link in Safari or Chrome on your phone. Choose **Open camera**, allow access and aim at one or more paintings. Walk around them to see the scene from another angle. If you’re away from the exhibition, choose a painting below and drag to look around.
+## At the exhibit
 
-[Lion](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=lion) · [Blue portrait](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=blue) · [Copper portrait](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=copper) · [Longhorn](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=longhorn)
+Open the link in Safari or Chrome, tap **Open camera**, and allow camera access. Start with a print in view. Walk closer or turn toward another piece. Several works can play together. If you lose a work, bring back a distinctive detail or step back until you see the edges.
 
-Tap the longhorn to get its attention. Use the speaker button for sound. The record button captures up to one minute of camera and artwork together. Stop and choose **Save Video** or **Download** where available.
+Tap the red button to record up to a minute. Tap it again and choose **Save Video** or **Download** where available. Sound accompanies the four original paintings. The 53 new works are silent, looping interpretations of the prints, created with local AI motion, depth estimation and image processing. The gallery titles are descriptive.
 
-For a borderless experience on iPhone, use Safari’s Share menu, select **Add to Home Screen**, enable **Open as Web App** if shown and open the new icon.
+For a borderless experience on iPhone, use Safari’s Share menu, select **Add to Home Screen**, enable **Open as Web App** if shown, and launch from that icon. Normal browser tabs can retain their navigation bars.
 
-## Privacy
+## Explore from home
 
-The tracker processes frames on the phone. The exhibit uses no microphone and never uploads camera footage or recordings. WebGL, camera access, recording and full screen depend on browser and device support.
+In the gallery, choose a print and swipe between works. Drag within a painting to look around. Tap the longhorn to get its attention.
+
+[Four paintings together](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=1) · [Lion](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=lion) · [Blue portrait](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=blue) · [Copper portrait](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=copper) · [Longhorn](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=longhorn)
+
+## Exhibit devices
+
+While on Wi-Fi, open [offline setup](https://wesley-d5.github.io/quantum-canvas-exhibit/?setup=1) on the device you plan to use. Select **Save for offline use**, keep the page open, and wait for the ready message. Launch in the same browser or installed app. Browsers may remove local data to reclaim storage. Recheck before the event and after each release. The [smaller video edition](https://wesley-d5.github.io/quantum-canvas-exhibit/?compact=1) is available for busy networks.
+
+## Privacy and compatibility
+
+Recognition happens on your device. The exhibit does not request microphone access or send camera frames or recordings to a server. The web host serves the public artwork, videos, and application files. Camera, recording, fullscreen, offline storage and the number of simultaneous animations depend on the browser and device. Very close views of uniform areas and strong reflections can interrupt recognition.
 
 ## Credits
 
