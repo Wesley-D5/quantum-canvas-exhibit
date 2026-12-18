@@ -8,7 +8,7 @@ Open the link in Safari or Chrome, tap **Open camera**, and allow camera access.
 
 Tap the red button to record up to a minute. Tap it again and choose **Save Video** or **Download** where available. Sound accompanies the four original paintings. Layered Studio Lab photos have two to six planes each, plus a distant curved backdrop. All 84 works respond to viewpoint. Some titles are descriptive. The aerialist, motorcycle and six concert prints were sourced from phone views, so those previews have less fine detail.
 
-Each cutout uses the original photo. People hold their pose as the viewing angle changes. Earlier masks, scenery and overhead views used Google Nano Banana 3 on Higgsfield. This edition also uses individually traced layers, height maps and generated background extensions from OpenAI. The renderer traces the view through the print into each scene. The floor, rear wall and ceiling meet along the photographed perspective lines. The sky or distant ceiling appears through the opening as you look up. Areas beyond the original camera view are reconstructions.
+Photo layers preserve the photographed poses as the viewing angle changes. Hidden details are reconstructed where the foreground blocks the view. In the two lowest-resolution crowd scenes, some hands and equipment are interpretations of the hallway photos. Earlier masks, scenery and overhead views used Google Nano Banana 3 on Higgsfield. This edition also uses individually traced layers, height maps and generated background extensions from OpenAI. The renderer traces the view through the print into each scene. The floor, rear wall and ceiling meet along the photographed perspective lines. The sky or distant ceiling appears through the opening as you look up. Areas beyond the original camera view are reconstructions.
 
 On sets with an LED wall, the view through the display can move farther than the physical stage as you walk. Try [Desert Test Drive](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=5818&angle=31&lights=1), [Forest Run](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=5823&angle=-36&lights=1) or [Twisted Tea](https://wesley-d5.github.io/quantum-canvas-exhibit/?preview=5828&angle=34&lights=1).
 
@@ -24,7 +24,7 @@ In the gallery, choose **New**, **Paintings** or **Hallway**. Drag to look sidew
 
 ## Exhibit devices
 
-While on Wi-Fi, open [offline setup](https://wesley-d5.github.io/quantum-canvas-exhibit/?setup=1) on the device you plan to use. Select **Save for offline use**, keep the page open, and wait for the ready message. Launch in the same browser or installed app. Browsers may remove local data to reclaim storage. Recheck before the event and after each release. The [compact edition](https://wesley-d5.github.io/quantum-canvas-exhibit/?compact=1) is available for busy networks.
+While on Wi-Fi, open [offline setup](https://wesley-d5.github.io/quantum-canvas-exhibit/?setup=1) on the device you plan to use. Both options include all 84 works. The standard download uses about 88 MB. For full-size photos and close views, select **High detail** for about 217 MB. Select **Save for offline use**, keep the page open and wait for the ready message. Launch in the same browser or installed app. Browsers may remove local data to reclaim storage. Recheck before the event and after each release. The [compact edition](https://wesley-d5.github.io/quantum-canvas-exhibit/?compact=1) is available for busy networks.
 
 ## Privacy and compatibility
 
